@@ -1,0 +1,10 @@
+2025-12-05 22:44:54.921 -06:00 [INF] HTTP OPTIONS /api/autenticacion/login responded 204 in 6.6463 ms
+2025-12-05 22:44:56.040 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 1072.2460 ms
+2025-12-05 22:45:13.804 -06:00 [INF] HTTP OPTIONS /api/autenticacion/login responded 204 in 1.0423 ms
+2025-12-05 22:45:13.961 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 152.7692 ms
+2025-12-05 22:45:42.210 -06:00 [INF] HTTP GET /api/usuarios responded 401 in 15.6217 ms
+2025-12-05 22:46:04.517 -06:00 [INF] HTTP GET /api/usuarios responded 401 in 9.9600 ms
+2025-12-05 22:46:37.248 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 43.9453 ms
+2025-12-05 22:46:41.848 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 5.7290 ms
+2025-12-05 22:46:45.575 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 2.7694 ms
+2025-12-05 22:46:52.376 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 4.5151 ms

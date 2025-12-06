@@ -1,0 +1,5 @@
+2025-12-05 22:52:05.928 -06:00 [INF] HTTP OPTIONS /api/autenticacion/login responded 204 in 6.2490 ms
+2025-12-05 22:52:06.721 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 682.1756 ms
+2025-12-05 22:52:14.378 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 226.1341 ms
+2025-12-05 22:53:01.275 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 168.6230 ms
+2025-12-05 22:54:53.696 -06:00 [INF] HTTP POST /api/autenticacion/login responded 401 in 51.5655 ms

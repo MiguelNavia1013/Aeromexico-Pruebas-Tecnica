@@ -1,0 +1,6 @@
+@Aeromexico.Usuarios.Api_HostAddress = http://localhost:5054
+
+GET {{Aeromexico.Usuarios.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

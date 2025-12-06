@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Aeromexico-Pruebas-Tecnica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F91D2C67-4E5A-4CFE-A48C-1F07589D94D9}|Aeromexico.Usuarios.Api\\Aeromexico.Usuarios.Api.csproj|c:\\aeromexico-pruebas-tecnica\\aeromexico.usuarios.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F91D2C67-4E5A-4CFE-A48C-1F07589D94D9}|Aeromexico.Usuarios.Api\\Aeromexico.Usuarios.Api.csproj|solutionrelative:aeromexico.usuarios.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F91D2C67-4E5A-4CFE-A48C-1F07589D94D9}|Aeromexico.Usuarios.Api\\Aeromexico.Usuarios.Api.csproj|c:\\aeromexico-pruebas-tecnica\\aeromexico.usuarios.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F91D2C67-4E5A-4CFE-A48C-1F07589D94D9}|Aeromexico.Usuarios.Api\\Aeromexico.Usuarios.Api.csproj|solutionrelative:aeromexico.usuarios.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA97765-3254-4746-9472-4C5D9FCF0F3A}|Aeromexico.Usuarios.Infraestructura\\Aeromexico.Usuarios.Infraestructura.csproj|c:\\aeromexico-pruebas-tecnica\\aeromexico.usuarios.infraestructura\\persistencia\\contextoaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA97765-3254-4746-9472-4C5D9FCF0F3A}|Aeromexico.Usuarios.Infraestructura\\Aeromexico.Usuarios.Infraestructura.csproj|solutionrelative:aeromexico.usuarios.infraestructura\\persistencia\\contextoaplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7CAEC72-8B70-4DD7-862D-791EDB290ACA}|Aeromexico.Usuarios.Dominio\\Aeromexico.Usuarios.Dominio.csproj|c:\\aeromexico-pruebas-tecnica\\aeromexico.usuarios.dominio\\entidades\\registroauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7CAEC72-8B70-4DD7-862D-791EDB290ACA}|Aeromexico.Usuarios.Dominio\\Aeromexico.Usuarios.Dominio.csproj|solutionrelative:aeromexico.usuarios.dominio\\entidades\\registroauditoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Aeromexico.Usuarios.Api\\appsettings.json",
+              "ToolTip": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Api\\appsettings.json",
+              "RelativeToolTip": "Aeromexico.Usuarios.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T04:32:00.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContextoAplicacion.cs",
+              "DocumentMoniker": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Infraestructura\\Persistencia\\ContextoAplicacion.cs",
+              "RelativeDocumentMoniker": "Aeromexico.Usuarios.Infraestructura\\Persistencia\\ContextoAplicacion.cs",
+              "ToolTip": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Infraestructura\\Persistencia\\ContextoAplicacion.cs",
+              "RelativeToolTip": "Aeromexico.Usuarios.Infraestructura\\Persistencia\\ContextoAplicacion.cs",
+              "ViewState": "AQIAADIAAAAAAAAAAAAIwFQAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:19:11.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegistroAuditoria.cs",
+              "DocumentMoniker": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Dominio\\Entidades\\RegistroAuditoria.cs",
+              "RelativeDocumentMoniker": "Aeromexico.Usuarios.Dominio\\Entidades\\RegistroAuditoria.cs",
+              "ToolTip": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Dominio\\Entidades\\RegistroAuditoria.cs",
+              "RelativeToolTip": "Aeromexico.Usuarios.Dominio\\Entidades\\RegistroAuditoria.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T23:18:20.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Aeromexico.Usuarios.Api\\Program.cs",
+              "ToolTip": "C:\\Aeromexico-Pruebas-Tecnica\\Aeromexico.Usuarios.Api\\Program.cs",
+              "RelativeToolTip": "Aeromexico.Usuarios.Api\\Program.cs",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAAwJQAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T22:21:46.325Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1072,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

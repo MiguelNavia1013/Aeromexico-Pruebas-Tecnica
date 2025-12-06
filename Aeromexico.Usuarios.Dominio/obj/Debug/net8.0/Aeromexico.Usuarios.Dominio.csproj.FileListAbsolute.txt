@@ -1,0 +1,11 @@
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\bin\Debug\net8.0\Aeromexico.Usuarios.Dominio.deps.json
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\bin\Debug\net8.0\Aeromexico.Usuarios.Dominio.dll
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\bin\Debug\net8.0\Aeromexico.Usuarios.Dominio.pdb
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\Aeromexico.Usuarios.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\Aeromexico.Usuarios.Dominio.AssemblyInfoInputs.cache
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\Aeromexico.Usuarios.Dominio.AssemblyInfo.cs
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\Aeromexico.Usuarios.Dominio.csproj.CoreCompileInputs.cache
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\Aeromexico.Usuarios.Dominio.dll
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\refint\Aeromexico.Usuarios.Dominio.dll
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\Aeromexico.Usuarios.Dominio.pdb
+C:\Aeromexico-Pruebas-Tecnica\Aeromexico.Usuarios.Dominio\obj\Debug\net8.0\ref\Aeromexico.Usuarios.Dominio.dll
